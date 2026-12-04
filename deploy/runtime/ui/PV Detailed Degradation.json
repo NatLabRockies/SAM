@@ -1,8 +1,91 @@
 {
     "Name": "PV Detailed Degradation",
-    "Width": 500.0,
-    "Height": 300.0,
+    "Width": 947.0,
+    "Height": 652.0,
     "FormObjects": {
+        "Numeric": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "current_deg_escal"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 453.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 144.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 90.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Value": {
+                    "Type": 1.0,
+                    "Double": 0.0
+                },
+                "Mode": {
+                    "Type": 3.0,
+                    "Integer": 1.0
+                },
+                "Format": {
+                    "Type": 3.0,
+                    "Integer": 0.0
+                },
+                "Decimals": {
+                    "Type": 3.0,
+                    "Integer": 3.0
+                },
+                "Prefix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Suffix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "ThousandsSep": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "Editable": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "ForeColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 0.0,
+                        "Green": 0.0,
+                        "Blue": 0.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "BackColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 255.0,
+                        "Green": 255.0,
+                        "Blue": 255.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "TabOrder": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                }
+            }
+        },
         "SchedNumeric": {
             "Visible": 1.0,
             "ObjectProperties": {
@@ -53,6 +136,113 @@
                 "TabOrder": {
                     "Type": 3.0,
                     "Integer": -1.0
+                }
+            }
+        },
+        "Plot": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "degradation_ivplot"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 45.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 180.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 837.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 400.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                }
+            }
+        },
+        "Choice": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "degradation_plot_year"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 675.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 141.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 105.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Items": {
+                    "Type": 6.0,
+                    "StringList": ""
+                },
+                "Selection": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                },
+                "TabOrder": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                }
+            }
+        },
+        "GroupBox": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "object 4"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 9.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 6.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 918.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 600.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Caption": {
+                    "Type": 5.0,
+                    "String": "Detailed degradation"
+                },
+                "Bold": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
                 }
             }
         },
@@ -118,6 +308,43 @@
                 }
             }
         },
+        "Button": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "runDegCalc"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 807.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 144.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 90.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Caption": {
+                    "Type": 5.0,
+                    "String": "Run Calcs"
+                },
+                "TabOrder": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                }
+            }
+        },
         "CheckBox": {
             "Visible": 1.0,
             "ObjectProperties": {
@@ -127,11 +354,11 @@
                 },
                 "X": {
                     "Type": 3.0,
-                    "Integer": 150.0
+                    "Integer": 477.0
                 },
                 "Y": {
                     "Type": 3.0,
-                    "Integer": 249.0
+                    "Integer": 21.0
                 },
                 "Width": {
                     "Type": 3.0,
@@ -147,11 +374,94 @@
                 },
                 "Caption": {
                     "Type": 5.0,
-                    "String": "CheckBox"
+                    "String": "Use voltage current degradation"
                 },
                 "State": {
                     "Type": 2.0,
                     "Boolean": 1.0
+                },
+                "TabOrder": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                }
+            }
+        },
+        "Numeric": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "voltage_deg_escal"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 450.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 102.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 90.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Value": {
+                    "Type": 1.0,
+                    "Double": 0.0
+                },
+                "Mode": {
+                    "Type": 3.0,
+                    "Integer": 1.0
+                },
+                "Format": {
+                    "Type": 3.0,
+                    "Integer": 0.0
+                },
+                "Decimals": {
+                    "Type": 3.0,
+                    "Integer": 3.0
+                },
+                "Prefix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Suffix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "ThousandsSep": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "Editable": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "ForeColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 0.0,
+                        "Green": 0.0,
+                        "Blue": 0.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "BackColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 255.0,
+                        "Green": 255.0,
+                        "Blue": 255.0,
+                        "Alpha": 255.0
+                    }
                 },
                 "TabOrder": {
                     "Type": 3.0,
@@ -214,6 +524,19 @@
         }
     },
     "VarDatabase": {
+        "current_deg_escal": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Current deg escalation",
+            "Units": "%/yr",
+            "Group": "",
+            "IndexLabels": "",
+            "Flags": 2.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
         "current_degradation": {
             "Version": 4.0,
             "Type": 2.0,
@@ -222,6 +545,21 @@
             "Group": "PV Detailed Degradation",
             "IndexLabels": "",
             "Flags": 2.0,
+            "DefaultValue": [
+                0.5
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "dc_degradation": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "",
+            "Units": "",
+            "Group": "",
+            "IndexLabels": "",
+            "Flags": 8.0,
             "DefaultValue": [
                 0.0
             ],
@@ -241,6 +579,19 @@
                 0.0
             ],
             "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "degradation_plot_year": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Plot year",
+            "Units": "year",
+            "Group": "PV Detailed Degradation",
+            "IndexLabels": "",
+            "Flags": 2.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Choice",
             "sscVariableName": "",
             "sscVariableValue": ""
         },
@@ -270,6 +621,19 @@
             "sscVariableName": "",
             "sscVariableValue": ""
         },
+        "voltage_deg_escal": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Voltage deg escalation",
+            "Units": "%/yr",
+            "Group": "",
+            "IndexLabels": "",
+            "Flags": 2.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
         "voltage_degradation": {
             "Version": 4.0,
             "Type": 2.0,
@@ -279,7 +643,7 @@
             "IndexLabels": "",
             "Flags": 2.0,
             "DefaultValue": [
-                0.0
+                0.5
             ],
             "UIObject": "Default",
             "sscVariableName": "",
@@ -296,6 +660,10 @@
         "// so provide dummy value here\r",
         "equations {'degradation'} = define() {\r",
         "\treturn [0];\r",
+        "};\r",
+        "\r",
+        "equations {'dc_degradation'} = define() {\r",
+        "\treturn [0];\r",
         "};"
     ],
     "Callbacks": [
@@ -303,6 +671,227 @@
         "{\r",
         "\tproperty('voltage_degradation','FixedLength',value('analysis_period'));\r",
         "\tproperty('current_degradation','FixedLength',value('analysis_period'));\r",
-        "};"
+        "\tcheckbox_volt_deg();\r",
+        "\tupdate_year_select();\r",
+        "\tplot_degradation_iv_curves();\r",
+        "};\r",
+        "\r",
+        "on_change{'use_voltage_current_degradation'} = define() \r",
+        "{\r",
+        "\tcheckbox_volt_deg();\r",
+        "\t//plot_degradation_iv_curves();\r",
+        "};\r",
+        "/*\r",
+        "on_change{'degradation_plot_year'} = define()\r",
+        "{\r",
+        "\tplot_degradation_iv_curves();\r",
+        "};\r",
+        "\r",
+        "on_change{'voltage_degradation'} = define()\r",
+        "{\r",
+        "\tplot_degradation_iv_curves();\r",
+        "};\r",
+        "\r",
+        "on_change{'current_degradation'} = define()\r",
+        "{\r",
+        "\tplot_degradation_iv_curves();\r",
+        "};\r",
+        "*/\r",
+        "on_change{'runDegCalc'} = define() \r",
+        "{\r",
+        "\tplot_degradation_iv_curves();\r",
+        "};\r",
+        "\r",
+        "function checkbox_volt_deg() {\r",
+        "\tcheck = value('use_voltage_current_degradation');\r",
+        "\tenable('voltage_degradation', check);\r",
+        "\tenable('current_degradation', check);\r",
+        "\tenable('voltage_deg_escal', check);\r",
+        "\tenable('current_deg_escal', check);\r",
+        "\tenable('degradation_plot_year', check);\r",
+        "\r",
+        "}",
+        "",
+        "function current_at_voltage_cec(Vmodule, IL_ref, IO_ref, RS, A_ref, RSH_ref, I_mp_ref)",
+        "{",
+        "\tIold = 0.0;",
+        "\tInew = I_mp_ref;",
+        "\tit = 0;",
+        "\twhile(abs(Inew-Iold)>1e-4 && it<4000)",
+        "\t{",
+        "\t\tIold = Inew;",
+        "\t\tF = IL_ref-Iold-IO_ref*(exp((Vmodule+Iold*RS)/A_ref)-1)-(Vmodule+Iold*RS)/RSH_ref;",
+        "\t\tFprime = -1-IO_ref*(RS/A_ref)*exp((Vmodule+Iold*RS)/A_ref)-(RS/RSH_ref);",
+        "\t\tInew = max(0.0,Iold-(F/Fprime));",
+        "\t\tit += 1;",
+        "\t}",
+        "\treturn Inew;",
+        "}",
+        "",
+        "function cec_model_ivcurve(Irr,TcC,a,Il,Io,Rs,Rsh,Adj,alpha,I_mp_ref,vmax,np,x,y)",
+        "{",
+        "\tT_cell = TcC+273.15;",
+        "\tKB = 1.38e-23/(1.6e-19);",
+        "\tTc_ref = 25+273.15;",
+        "\teg0 = 1.121;",
+        "\tI_ref = 1000;",
+        "\tmuIsc = alpha*(1-Adj/100);",
+        "\tEG = eg0*(1-0.0002677*(T_cell-Tc_ref));",
+        "\tIO_oper = Io*pow(T_cell/Tc_ref,3)*exp(eg0/(KB*Tc_ref)-EG/(KB*T_cell));",
+        "\tA_oper = a*T_cell/Tc_ref;",
+        "\tRsh_oper = Rsh*(I_ref/Irr);",
+        "\tIL_oper = Irr/I_ref*(Il+muIsc*(T_cell-Tc_ref));",
+        "\tif(IL_oper<0) IL_oper=0;",
+        "\tincr = vmax/(np-1);",
+        "\tV=0;",
+        "\tfor(i=0;i<np;i++)",
+        "\t{",
+        "\t\tx[i]=V;",
+        "\t\ty[i]=current_at_voltage_cec(V,IL_oper,IO_oper,Rs,A_oper,Rsh_oper,I_mp_ref);",
+        "\t\tV += incr;",
+        "\t}",
+        "}",
+        "",
+        "function plot_degradation_iv_curves()",
+        "{",
+        "\tif(!value('use_voltage_current_degradation'))",
+        "\t{",
+        "\t\tclearplot('degradation_ivplot');",
+        "\t\treturn;",
+        "\t}",
+        "",
+        "\tobj=ssc_create();",
+        "\tssc_var(obj,'analysis_period',value('analysis_period'));",
+        "\tssc_var(obj,'voltage_degradation',value('voltage_degradation'));",
+        "\tssc_var(obj,'current_degradation',value('current_degradation'));",
+        "",
+        "\tif(value('module_model')==1)",
+        "\t{",
+        "\t\tssc_var(obj,'cec_area',value('cec_area'));",
+        "\t\tssc_var(obj,'cec_v_mp_ref',value('cec_v_mp_ref'));",
+        "\t\tssc_var(obj,'cec_i_mp_ref',value('cec_i_mp_ref'));",
+        "\t\tssc_var(obj,'cec_v_oc_ref',value('cec_v_oc_ref'));",
+        "\t\tssc_var(obj,'cec_i_sc_ref',value('cec_i_sc_ref'));",
+        "\t\tssc_var(obj,'cec_alpha_sc',value('cec_alpha_sc'));",
+        "\t\tssc_var(obj,'cec_beta_oc',value('cec_beta_oc'));",
+        "\t\tssc_var(obj,'cec_gamma_pmp',value('cec_gamma_pmp'));",
+        "\t\tssc_var(obj,'cec_a_ref',value('cec_a_ref'));",
+        "\t\tssc_var(obj,'cec_i_l_ref',value('cec_i_l_ref'));",
+        "\t\tssc_var(obj,'cec_i_o_ref',value('cec_i_o_ref'));",
+        "\t\tssc_var(obj,'cec_r_s',value('cec_r_s'));",
+        "\t\tssc_var(obj,'cec_r_sh_ref',value('cec_r_sh_ref'));",
+        "\t\tssc_var(obj,'cec_adjust',value('cec_adjust'));",
+        "\t}",
+        "\telseif(value('module_model')==2)",
+        "\t{",
+        "\t\tsix=ssc_create();",
+        "\t\tssc_var(six,'celltype',?${6par_celltech}[ 'monoSi','multiSi/polySi','CdTe','CIS','CIGS','Amorphous']);",
+        "\t\tssc_var(six,'Vmp',value('6par_vmp'));",
+        "\t\tssc_var(six,'Imp',value('6par_imp'));",
+        "\t\tssc_var(six,'Voc',value('6par_voc'));",
+        "\t\tssc_var(six,'Isc',value('6par_isc'));",
+        "\t\tssc_var(six,'alpha_isc',value('6par_aisc'));",
+        "\t\tssc_var(six,'beta_voc',value('6par_bvoc'));",
+        "\t\tssc_var(six,'gamma_pmp',value('6par_gpmp'));",
+        "\t\tssc_var(six,'Nser',value('6par_nser'));",
+        "\t\tssc_var(six,'Tref',25);",
+        "\t\tif(ssc_exec(six,'6parsolve',{'show_dialog'=false,'hold_dialog'=false})!=0)",
+        "\t\t{",
+        "\t\t\tssc_free(six);",
+        "\t\t\tssc_free(obj);",
+        "\t\t\tclearplot('degradation_ivplot');",
+        "\t\t\treturn;",
+        "\t\t}",
+        "\t\tssc_var(obj,'cec_area',value('6par_area'));",
+        "\t\tssc_var(obj,'cec_v_mp_ref',value('6par_vmp'));",
+        "\t\tssc_var(obj,'cec_i_mp_ref',value('6par_imp'));",
+        "\t\tssc_var(obj,'cec_v_oc_ref',value('6par_voc'));",
+        "\t\tssc_var(obj,'cec_i_sc_ref',value('6par_isc'));",
+        "\t\tssc_var(obj,'cec_alpha_sc',value('6par_aisc'));",
+        "\t\tssc_var(obj,'cec_beta_oc',value('6par_bvoc'));",
+        "\t\tssc_var(obj,'cec_gamma_pmp',value('6par_gpmp'));",
+        "\t\tssc_var(obj,'cec_a_ref',ssc_var(six,'a'));",
+        "\t\tssc_var(obj,'cec_i_l_ref',ssc_var(six,'Il'));",
+        "\t\tssc_var(obj,'cec_i_o_ref',ssc_var(six,'Io'));",
+        "\t\tssc_var(obj,'cec_r_s',ssc_var(six,'Rs'));",
+        "\t\tssc_var(obj,'cec_r_sh_ref',ssc_var(six,'Rsh'));",
+        "\t\tssc_var(obj,'cec_adjust',ssc_var(six,'Adj'));",
+        "\t\tssc_free(six);",
+        "\t}",
+        "\telse",
+        "\t{",
+        "\t\tssc_free(obj);",
+        "\t\tclearplot('degradation_ivplot');",
+        "\t\treturn;",
+        "\t}",
+        "",
+        "\tif(ssc_exec(obj,'cecdegradation',{'show_dialog'=false,'hold_dialog'=false})!=0)",
+        "\t{",
+        "\t\tssc_free(obj);",
+        "\t\tclearplot('degradation_ivplot');",
+        "\t\treturn;",
+        "\t}",
+        "",
+        "\tVmp=ssc_var(obj,'cec_v_mp_ref_year');",
+        "\tImp=ssc_var(obj,'cec_i_mp_ref_year');",
+        "\tVoc=ssc_var(obj,'cec_v_oc_ref_year');",
+        "\tIsc=ssc_var(obj,'cec_i_sc_ref_year');",
+        "\ta=ssc_var(obj,'cec_a_ref_year');",
+        "\tIl=ssc_var(obj,'cec_i_l_ref_year');",
+        "\tIo=ssc_var(obj,'cec_i_o_ref_year');",
+        "\tRs=ssc_var(obj,'cec_r_s_year');",
+        "\tRsh=ssc_var(obj,'cec_r_sh_ref_year');",
+        "\tAdj=ssc_var(obj,'cec_adjust_year');",
+        "\talpha=ssc_var(obj,'cec_alpha_sc_year');",
+        "\tssc_free(obj);",
+        "",
+        "\tplot_year=value('degradation_plot_year');",
+        "\tif(plot_year<0) plot_year=0;",
+        "\tif(plot_year>=#Vmp) plot_year=#Vmp-1;",
+        "",
+        "\tvmax=Voc[0];",
+        "\timax=Isc[0];",
+        "\tif(plot_year>0)",
+        "\t{",
+        "\t\tif(Voc[plot_year]>vmax) vmax=Voc[plot_year];",
+        "\t\tif(Isc[plot_year]>imax) imax=Isc[plot_year];",
+        "\t}",
+        "",
+        "\tnp=150;",
+        "\txx=alloc(np);",
+        "\tyy=alloc(np);",
+        "\tcurves=[[1000,25,'black'],[800,25,'blue'],[600,25,'red'],[400,25,'forest green'],[200,25,'orange']];",
+        "\tsetplot('degradation_ivplot');",
+        "\tclearplot('degradation_ivplot');",
+        "\tfor(i=0;i<#curves;i++)",
+        "\t{",
+        "\t\tcec_model_ivcurve(curves[i][0],curves[i][1],a[0],Il[0],Io[0],Rs[0],Rsh[0],Adj[0],alpha[0],Imp[0],vmax,np,xx,yy);",
+        "\t\tplot(xx,yy,{'series'=sprintf('Year 0 baseline %g W/m^2',curves[i][0]),'size'=2,'color'=curves[i][2],'style'= 'dash'});",
+        "\t}",
+        "",
+        "\tif(plot_year>0)",
+        "\t{",
+        "\t\tfor(i=0;i<#curves;i++)",
+        "\t\t{",
+        "\t\t\tcec_model_ivcurve(curves[i][0],curves[i][1],a[plot_year],Il[plot_year],Io[plot_year],Rs[plot_year],Rsh[plot_year],Adj[plot_year],alpha[plot_year],Imp[plot_year],vmax,np,xx,yy);",
+        "\t\t\tplot(xx,yy,{'series'=sprintf('Year %g %g W/m^2',plot_year,curves[i][0]),'size'=2,'color'=curves[i][2],'style'= 'solid'});",
+        "\t\t}",
+        "\t}",
+        "",
+        "\tplotopt({'title'=sprintf('Degraded IV curves'),'popup'=true,'backcolor'=[255,255,255],'legend'=true,'legendpos'='bottom'});",
+        "\taxis('x1',{'label'='Voltage (V)','min'=0,'max'=ceil(vmax*1.01)});",
+        "\taxis('y1',{'label'='Current (A)','min'=0,'max'=imax*1.05});",
+        "}\r",
+        "\r",
+        "function update_year_select() {\r",
+        "\tyears = value('analysis_period');\r",
+        "\tyear_array = [];\r",
+        "\t\r",
+        "\tfor (i=1; i <= years; i++) {\r",
+        "\t\tyear_array[i-1] = to_string(i);\r",
+        "\t}\r",
+        "\t\r",
+        "\tproperty('degradation_plot_year', 'Items', year_array);\t\r",
+        "}"
     ]
 }
