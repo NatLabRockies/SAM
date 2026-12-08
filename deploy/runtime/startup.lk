@@ -3635,11 +3635,16 @@ sethybridvariabledependencies([
 { 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'sales_tax_rate', 'DependentVartableIndex' = 0,'DependentVariableName' = 'sales_tax_rate'},
 { 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'sales_tax_rate', 'DependentVartableIndex' = 1,'DependentVariableName' = 'sales_tax_rate'},
 { 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'start_day_of_week', 'DependentVartableIndex' = 1,'DependentVariableName' = 'start_day_of_week'},
-{ 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'dispatch_sched_weekday', 'DependentVartableIndex' = 1,'DependentVariableName' = 'dispatch_sched_weekday'}, // mspt dispatch
-{ 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'dispatch_sched_weekend', 'DependentVartableIndex' = 1,'DependentVariableName' = 'dispatch_sched_weekend'}, // mspt dispatch
-{ 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'dispatch_tod_factors', 'DependentVartableIndex' = 1,'DependentVariableName' = 'dispatch_tod_factors'}, // mspt dispatch
+{ 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'ppa_multiplier_model', 'DependentVartableIndex' = 1,'DependentVariableName' = 'ppa_multiplier_model'}, 		// mspt dispatch
+{ 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'ppa_price_input', 'DependentVartableIndex' = 1,'DependentVariableName' = 'ppa_price_input'}, 					// mspt dispatch
+{ 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'dispatch_sched_weekday', 'DependentVartableIndex' = 1,'DependentVariableName' = 'dispatch_sched_weekday'}, 	// mspt dispatch
+{ 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'dispatch_sched_weekend', 'DependentVartableIndex' = 1,'DependentVariableName' = 'dispatch_sched_weekend'}, 	// mspt dispatch
+{ 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'dispatch_tod_factors', 'DependentVartableIndex' = 1,'DependentVariableName' = 'dispatch_tod_factors'}, 		// mspt dispatch
+{ 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'dispatch_factors_ts', 'DependentVartableIndex' = 1,'DependentVariableName' = 'dispatch_factors_ts'}, 			// mspt dispatch
+{ 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'ppa_soln_mode', 'DependentVartableIndex' = 1,'DependentVariableName' = 'ppa_soln_mode'},
 { 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'sales_tax_rate', 'DependentVartableIndex' = 0,'DependentVariableName' = 'sales_tax_rate'},
 { 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'sales_tax_rate', 'DependentVartableIndex' = 1,'DependentVariableName' = 'sales_tax_rate'}
+
 /*
 //Long list of battery variables to map
 { 'IndependentVartableIndex' = 2,'IndependentVariableName' = 'batt_ac_dc_efficiency', 'DependentVartableIndex' = 1,'DependentVariableName' = 'batt_ac_dc_efficiency'},
