@@ -34,6 +34,12 @@
     "6par_transient_thermal_model_unit_mass": 11.0919,
     "6par_vmp": 41.4,
     "6par_voc": 49.2,
+    "ac_lifetime_losses": [
+        0.0
+    ],
+    "ac_lifetime_losses_ui": [
+        0.0
+    ],
     "acwiring_loss": 1.0,
     "adjust": 0.0,
     "adjust_constant": 0.0,
@@ -621,6 +627,12 @@
     "dc_degradation": [
         0.0
     ],
+    "dc_lifetime_losses": [
+        0.0
+    ],
+    "dc_lifetime_losses_ui": [
+        0.0
+    ],
     "dcoptimizer_loss": 0.0,
     "debt_message": "",
     "debt_option": 1.0,
@@ -628,6 +640,14 @@
     "degradation": [
         0.0
     ],
+    "degradation_plot_data": [
+        [
+            0.0
+        ]
+    ],
+    "degradation_plot_irradiance": 1000.0,
+    "degradation_plot_mode": 0.0,
+    "degradation_plot_subarray": 0.0,
     "degradation_plot_year": 0.0,
     "depr_alloc_custom_percent": 0.0,
     "depr_alloc_macrs_15_percent": 0.0,
@@ -10103,7 +10123,9 @@
     "dscr_maximum_debt_fraction": 100.0,
     "dscr_reserve_months": 6.0,
     "elev": 358.0,
+    "en_ac_lifetime_losses": 0.0,
     "en_batt": 0.0,
+    "en_dc_lifetime_losses": 0.0,
     "en_electricity_rates": 0.0,
     "en_snow_model": 0.0,
     "en_wave_batt": 0.0,
@@ -21959,6 +21981,7 @@
     "sales_tax_value": 5.0,
     "salvage_percentage": 0.0,
     "salvage_value": 0.0,
+    "save_full_lifetime_variables": 1.0,
     "sd11par_AMa0": 0.9417,
     "sd11par_AMa1": 0.06516,
     "sd11par_AMa2": -0.02022,

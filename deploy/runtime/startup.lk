@@ -355,7 +355,7 @@ function setup_lifetime_page( degradation_mode )
 	}
 	else if ( degradation_mode == DEGRADATION_VOLTAGE)
 	{
-		addpage( [ [ 'PV Detailed Degradation'] ],
+		addpage( [ [ 'PV Detailed Degradation', 'Degradation AC DC Lifetime Daily', 'Degradation Lifetime Variables'] ],
                  { 'sidebar'='DC Degradation','help'='degradation/degradation_dc' } );
 	}
      // annual AC degradation over one year, 'degradation' requires 'system_use_lifetime = 0'
