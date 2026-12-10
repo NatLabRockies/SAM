@@ -3769,9 +3769,18 @@ addpage( [[ 'Rankine Cycle' ], [ 'User-Defined Power Cycle' ]],
 		{ 'sidebar'='MSPT Power Cycle', 'help'='mspt_power_cycle', 'exclusive_var' = 'pc_config',
 		  'exclusive_header_pages' = ['Molten Salt Tower Power Block Common'], 'bin_name'='CSPTowerMoltenSalt'} );
 addpage( [[ 'TES Direct Two Tank' ]], { 'sidebar'='MSPT Thermal Storage', 'help'='mspt_thermal_storage', 'bin_name'='CSPTowerMoltenSalt' } );
-addpage( [['Battery Model', 'Battery Bank Sizing', 'Battery Current and Capacity', 'Battery Configuration', {'name'='Battery Voltage', 'caption'='Battery Voltage', 'collapsible'=true, 'collapsible_var'='battery_voltage_shown'}, {'name'='Battery Losses', 'caption'='Battery Losses', 'collapsible'=true, 'collapsible_var'='battery_losses_shown'}, {'name'='Battery Thermal', 'caption'='Battery Thermal', 'collapsible'=true, 'collapsible_var'='battery_thermal_shown'}, 'Battery Enable' ]], { 'sidebar'='Battery Cell and System', 'help'='battery_storage', 'bin_name'='CSPTowerMoltenSalt'  } );
-addpage( [[ {'name'='Battery Life Cycle Calendar', 'caption'='Calendar and Cycle Degradation'}], [{'name'='Battery Life Empty 1','caption'='Li-on NMC/Graphite Degradation'}], [{'name'='Battery Life Empty 2','caption'='Li-ion LMO/LTO Degradation'}]], {'sidebar'='Battery Life', 'help'='battery_life' , 'exclusive_var' = 'batt_life_excl', 'exclusive_header_pages' = ['Battery Replacements','Battery Life Options' ], 'exclusive_tabs' = true, 'exclusive_hide' = true, 'bin_name'='CSPTowerMoltenSalt'  } );
-addpage( [[ 'MSPT System Control' ,
+
+addpage( [['Battery Model', 'Battery Bank Sizing', 'Battery Current and Capacity', 'Battery Configuration', 'Battery Dispatch Common',
+  {'name'='Battery Voltage', 'caption'='Battery Voltage', 'collapsible'=true, 'collapsible_var'='battery_voltage_shown'}, 
+  {'name'='Battery Losses', 'caption'='Battery Losses', 'collapsible'=true, 'collapsible_var'='battery_losses_shown'}, 
+  {'name'='Battery Thermal', 'caption'='Battery Thermal', 'collapsible'=true, 'collapsible_var'='battery_thermal_shown'}, 
+  'Battery Enable' ]], { 'sidebar'='Battery Cell and System', 'help'='battery_storage', 'bin_name'='CSPTowerMoltenSalt'  } );
+addpage( [[ {'name'='Battery Life Cycle Calendar', 'caption'='Calendar and Cycle Degradation'}], 
+  [{'name'='Battery Life Empty 1','caption'='Li-on NMC/Graphite Degradation'}], 
+  [{'name'='Battery Life Empty 2','caption'='Li-ion LMO/LTO Degradation'}]], 
+  {'sidebar'='Battery Life', 'help'='battery_life' , 'exclusive_var' = 'batt_life_excl', 'exclusive_header_pages' = ['Battery Replacements','Battery Life Options' ], 'exclusive_tabs' = true, 'exclusive_hide' = true, 'bin_name'='CSPTowerMoltenSalt'  } );
+
+addpage( [[ 'MSPT System Control' ,  
   {'name' = 'MSPT Dispatch Control', 'caption'='Dispatch Control', 'collapsible'=false, 'collapsible_var'='csp_dispatch_is_shown'} ]],
   { 'sidebar'='MSPT System Control', 'help'='mspt_system_control', 'bin_name'='CSPTowerMoltenSalt' } );
 addpage( [[ 'Degradation AC Single Year'], ], { 'sidebar'='MSPT AC Degradation','help'='degradation_ac', 'bin_name'='CSPTowerMoltenSalt' } );
