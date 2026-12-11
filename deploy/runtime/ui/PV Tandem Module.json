@@ -1,0 +1,1374 @@
+{
+    "Name": "PV Tandem Module",
+    "Width": 682.0,
+    "Height": 973.0,
+    "FormObjects": {
+        "Button": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "btnBrowseTandemFiles"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 555.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 390.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 90.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Caption": {
+                    "Type": 5.0,
+                    "String": "Browse"
+                },
+                "TabOrder": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                }
+            }
+        },
+        "GroupBox": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "object 4"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 12.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 21.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 650.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 460.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Caption": {
+                    "Type": 5.0,
+                    "String": "Group box"
+                },
+                "Bold": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                }
+            }
+        },
+        "Numeric": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "tandem_bottom_bandgap_value_25c"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 231.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 303.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 90.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Value": {
+                    "Type": 1.0,
+                    "Double": 0.0
+                },
+                "Mode": {
+                    "Type": 3.0,
+                    "Integer": 1.0
+                },
+                "Format": {
+                    "Type": 3.0,
+                    "Integer": 0.0
+                },
+                "Decimals": {
+                    "Type": 3.0,
+                    "Integer": 3.0
+                },
+                "Prefix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Suffix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "ThousandsSep": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "Editable": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "ForeColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 0.0,
+                        "Green": 0.0,
+                        "Blue": 0.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "BackColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 255.0,
+                        "Green": 255.0,
+                        "Blue": 255.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "TabOrder": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                }
+            }
+        },
+        "Numeric": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "tandem_bottom_j0_ratio"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 456.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 303.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 90.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Value": {
+                    "Type": 1.0,
+                    "Double": 0.0
+                },
+                "Mode": {
+                    "Type": 3.0,
+                    "Integer": 1.0
+                },
+                "Format": {
+                    "Type": 3.0,
+                    "Integer": 0.0
+                },
+                "Decimals": {
+                    "Type": 3.0,
+                    "Integer": 3.0
+                },
+                "Prefix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Suffix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "ThousandsSep": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "Editable": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "ForeColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 0.0,
+                        "Green": 0.0,
+                        "Blue": 0.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "BackColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 255.0,
+                        "Green": 255.0,
+                        "Blue": 255.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "TabOrder": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                }
+            }
+        },
+        "Plot": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "tandem_eqe_plot"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 15.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 486.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 644.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 300.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                }
+            }
+        },
+        "Library": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "tandem_module_name"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 30.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 45.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 617.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 203.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Library": {
+                    "Type": 5.0,
+                    "String": "Tandem Devices"
+                },
+                "Fields": {
+                    "Type": 5.0,
+                    "String": "Name,Description,Top Bandgap at 25 C,Bottom Bandgap at 25 C"
+                }
+            }
+        },
+        "TextEntry": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "tandem_spectral_resource_file"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 150.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 390.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 401.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Text": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Editable": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "ForeColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 0.0,
+                        "Green": 0.0,
+                        "Blue": 0.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "BackColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 255.0,
+                        "Green": 255.0,
+                        "Blue": 255.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "TabOrder": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                }
+            }
+        },
+        "Numeric": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "tandem_top_bandgap_value_25c"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 231.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 333.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 90.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Value": {
+                    "Type": 1.0,
+                    "Double": 0.0
+                },
+                "Mode": {
+                    "Type": 3.0,
+                    "Integer": 1.0
+                },
+                "Format": {
+                    "Type": 3.0,
+                    "Integer": 0.0
+                },
+                "Decimals": {
+                    "Type": 3.0,
+                    "Integer": 3.0
+                },
+                "Prefix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Suffix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "ThousandsSep": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "Editable": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "ForeColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 0.0,
+                        "Green": 0.0,
+                        "Blue": 0.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "BackColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 255.0,
+                        "Green": 255.0,
+                        "Blue": 255.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "TabOrder": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                }
+            }
+        },
+        "Numeric": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "tandem_top_j0_ratio"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 456.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 333.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 90.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Value": {
+                    "Type": 1.0,
+                    "Double": 0.0
+                },
+                "Mode": {
+                    "Type": 3.0,
+                    "Integer": 1.0
+                },
+                "Format": {
+                    "Type": 3.0,
+                    "Integer": 0.0
+                },
+                "Decimals": {
+                    "Type": 3.0,
+                    "Integer": 3.0
+                },
+                "Prefix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Suffix": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "ThousandsSep": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "Editable": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "ForeColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 0.0,
+                        "Green": 0.0,
+                        "Blue": 0.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "BackColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 255.0,
+                        "Green": 255.0,
+                        "Blue": 255.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "TabOrder": {
+                    "Type": 3.0,
+                    "Integer": -1.0
+                }
+            }
+        }
+    },
+    "VarDatabase": {
+        "tandem_bottom_area_cm2": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Area",
+            "Units": "cm2",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_bandgap_model": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Bottom Bandgap Model",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_bandgap_slope_per_k": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Bandgap Slope",
+            "Units": "eV/K",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_bandgap_temperature_c": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Bottom Bandgap Temperatures",
+            "Units": "C",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_bandgap_value_25c": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Bandgap at 25 C",
+            "Units": "eV",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_bandgap_values_ev": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Bottom Bandgap Values",
+            "Units": "eV",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_beta": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Luminescent Coupling",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_eqe_temperature_c": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Bottom EQE Temperatures",
+            "Units": "C",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_eqe_values": {
+            "Version": 4.0,
+            "Type": 3.0,
+            "Label": "Bottom EQE Matrix (wavelength by temperature)",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                [
+                    0.0
+                ]
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_eqe_wavelength_nm": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Bottom EQE Wavelengths",
+            "Units": "nm",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_gsh_s_cm2": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Shunt Conductance",
+            "Units": "S/cm2",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_j0_extra_activation_ev": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Extra J0 Activation Energy",
+            "Units": "eV",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_j0_ratio": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Bottom J0 Ratio",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_n": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Bottom Diode Ideality Factors",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_photocurrent_fit_degree": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Photocurrent Fit Degree",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_photocurrent_scale": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Photocurrent Scale",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_pn": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Polarity",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_rser_ohm_cm2": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Series Resistance",
+            "Units": "Ohm cm2",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_sigma_model": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Bottom Band-tail Width Model",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_sigma_slope_per_k": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Band-tail Width Slope",
+            "Units": "eV/K",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_sigma_temperature_c": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Bottom Band-tail Width Temperatures",
+            "Units": "C",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_sigma_value_25c": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Bottom Band-tail Width at 25 C",
+            "Units": "eV",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_bottom_sigma_values_ev": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Bottom Band-tail Width Values",
+            "Units": "eV",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_description": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Description",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_format": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Format",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_module_name": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Tandem module name",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "Tandem Devices|0",
+            "Flags": 19.0,
+            "DefaultValue": "III-V tandem (GaInP/GaAs)",
+            "UIObject": "Library",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_operation": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Operation",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_provenance_confidential": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Confidentiality",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_provenance_exported": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Export Date",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_provenance_sources": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Sources (JSON)",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_rz_ohm_cm2": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Middle Contact Resistance",
+            "Units": "Ohm cm2",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_spectral_resource_file": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Spectral weather file",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "<invalid>",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_area_cm2": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Area",
+            "Units": "cm2",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_bandgap_model": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Top Bandgap Model",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_bandgap_slope_per_k": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Bandgap Slope",
+            "Units": "eV/K",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_bandgap_temperature_c": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Top Bandgap Temperatures",
+            "Units": "C",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_bandgap_value_25c": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Bandgap at 25 C",
+            "Units": "eV",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_bandgap_values_ev": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Top Bandgap Values",
+            "Units": "eV",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_beta": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Luminescent Coupling",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_eqe_temperature_c": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Top EQE Temperatures",
+            "Units": "C",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_eqe_values": {
+            "Version": 4.0,
+            "Type": 3.0,
+            "Label": "Top EQE Matrix (wavelength by temperature)",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                [
+                    0.0
+                ]
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_eqe_wavelength_nm": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Top EQE Wavelengths",
+            "Units": "nm",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_gsh_s_cm2": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Shunt Conductance",
+            "Units": "S/cm2",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_j0_extra_activation_ev": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Extra J0 Activation Energy",
+            "Units": "eV",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_j0_ratio": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Top J0 Ratio",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_n": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Top Diode Ideality Factors",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_photocurrent_fit_degree": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Photocurrent Fit Degree",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_photocurrent_scale": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Photocurrent Scale",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_pn": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Polarity",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_rser_ohm_cm2": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Series Resistance",
+            "Units": "Ohm cm2",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_sigma_model": {
+            "Version": 4.0,
+            "Type": 4.0,
+            "Label": "Top Band-tail Width Model",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": "",
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_sigma_slope_per_k": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Band-tail Width Slope",
+            "Units": "eV/K",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_sigma_temperature_c": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Top Band-tail Width Temperatures",
+            "Units": "C",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_sigma_value_25c": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Top Band-tail Width at 25 C",
+            "Units": "eV",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_top_sigma_values_ev": {
+            "Version": 4.0,
+            "Type": 2.0,
+            "Label": "Top Band-tail Width Values",
+            "Units": "eV",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": [
+                0.0
+            ],
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        },
+        "tandem_version": {
+            "Version": 4.0,
+            "Type": 1.0,
+            "Label": "Version",
+            "Units": "",
+            "Group": "PV Tandem Module",
+            "IndexLabels": "",
+            "Flags": 8.0,
+            "DefaultValue": 0.0,
+            "UIObject": "Default",
+            "sscVariableName": "",
+            "sscVariableValue": ""
+        }
+    },
+    "Equations": [],
+    "Callbacks": [
+        "function tandem_plot_eqe_curve(mat, label, color) {\r",
+        "\tif (#mat < 2) {\r",
+        "\t\tmsgbox('No EQE data available for the ' + label + ' cell.');\r",
+        "\t\treturn;\r",
+        "\t}\r",
+        "\tcol = -1;\r",
+        "\tfor (i = 1; i < #mat[0]; i++) {\r",
+        "\t\tif (mat[0][i] == 25) {\r",
+        "\t\t\tcol = i;\r",
+        "\t\t\tbreak;\r",
+        "\t\t}\r",
+        "\t}\r",
+        "\tif (col < 0) {\r",
+        "\t\tmsgbox('No EQE data at 25 C for the ' + label + ' cell.');\r",
+        "\t\treturn;\r",
+        "\t}\r",
+        "\twavelength = alloc(#mat - 1);\r",
+        "\teqe = alloc(#mat - 1);\r",
+        "\tfor (i = 1; i < #mat; i++) {\r",
+        "\t\twavelength[i - 1] = mat[i][0];\r",
+        "\t\teqe[i - 1] = mat[i][col];\r",
+        "\t}\r",
+        "\tplot(wavelength, eqe, {'thick'=2, 'color'=color, 'series'=label});\r",
+        "}\r",
+        "\r",
+        "function tandem_plot_eqe() {\r",
+        "\tsetplot('tandem_eqe_plot');\r",
+        "\tclearplot('tandem_eqe_plot');\r",
+        "\tplotopt({'title'='EQE at 25 C', 'backcolor'=[255,255,255], 'legend'=true});\r",
+        "\tif (value('tandem_module_name') != '') {\r",
+        "\t\ttandem_plot_eqe_curve(value('tandem_top_eqe_values'), 'Top', [200,100,100]);\r",
+        "\t\ttandem_plot_eqe_curve(value('tandem_bottom_eqe_values'), 'Bottom', [100,100,200]);\r",
+        "\t}\r",
+        "\taxis('x1', {'label'='Wavelength (nm)'});\r",
+        "\taxis('y1', {'label'='EQE'});\r",
+        "\trefresh('tandem_eqe_plot');\r",
+        "}\r",
+        "\r",
+        "on_load{'PV Tandem Module'} = define() {\r",
+        "\ttandem_plot_eqe();\r",
+        "};\r",
+        "\r",
+        "on_change{'tandem_module_name'} = define() {\r",
+        "\trefresh();\r",
+        "\ttandem_plot_eqe();\r",
+        "};\r",
+        "\r",
+        "on_change{'btnBrowseTandemFiles'} = define() {\r",
+        "\tf_current = value('tandem_spectral_resource_file');\r",
+        "\tif ( !file_exists(f_current) ) {\r",
+        "\t\tfpath = homedir();\r",
+        "\t}\r",
+        "\telse {\r",
+        "\t\tfpath = path_only( f_current );\r",
+        "\t}\r",
+        "\t\r",
+        "\tf = choose_file( fpath , 'Choose a weather file', 'Weather Files (*.pkl)|*.pkl;');\r",
+        "\t\t\r",
+        "\tif ( f != '' ) {\r",
+        "\t\tf = replace(f, '\\\\', '/');\r",
+        "\t\tvalue( 'tandem_spectral_resource_file', f );\r",
+        "\t}\r",
+        "};"
+    ]
+}
