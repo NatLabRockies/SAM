@@ -25,7 +25,6 @@ function main(){
 		msgbox('This macro must be run from within a case.');
 		exit;
 	}
-
 	// get input_file from pop-up window
 	input_file = choose_file( homedir(), 'Choose TOUGH executable file', '(executable)|*.exe|(binary)|*.bin', false, false);
 	if (strlen(input_file) < 1){
@@ -42,6 +41,9 @@ function main(){
 	else
 		outln("TOUGH simulation did not run and the Geothermal Reservoir Model Input Table on the Geothermal Resource page not updated.");
 }
+
+
+macro.depth = get("resource_depth");
 
 // turn off macro execution for import into test
 main();
