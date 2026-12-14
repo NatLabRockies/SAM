@@ -51422,6 +51422,102 @@
     "system_itc_basis_cost_sta_include": 0.0,
     "system_itc_basis_percent": 58.8864933929068,
     "system_use_lifetime_output": 1.0,
+    "tandem_bottom_area_cm2": 0.0,
+    "tandem_bottom_bandgap_model": "",
+    "tandem_bottom_bandgap_slope_per_k": 0.0,
+    "tandem_bottom_bandgap_temperature_c": [
+        0.0
+    ],
+    "tandem_bottom_bandgap_value_25c": 0.0,
+    "tandem_bottom_bandgap_values_ev": [
+        0.0
+    ],
+    "tandem_bottom_beta": 0.0,
+    "tandem_bottom_eqe_temperature_c": [
+        0.0
+    ],
+    "tandem_bottom_eqe_values": [
+        [
+            0.0
+        ]
+    ],
+    "tandem_bottom_eqe_wavelength_nm": [
+        0.0
+    ],
+    "tandem_bottom_gsh_s_cm2": 0.0,
+    "tandem_bottom_j0_extra_activation_ev": 0.0,
+    "tandem_bottom_j0_ratio": [
+        0.0
+    ],
+    "tandem_bottom_n": [
+        0.0
+    ],
+    "tandem_bottom_photocurrent_fit_degree": 0.0,
+    "tandem_bottom_photocurrent_scale": 0.0,
+    "tandem_bottom_pn": 0.0,
+    "tandem_bottom_rser_ohm_cm2": 0.0,
+    "tandem_bottom_sigma_model": "",
+    "tandem_bottom_sigma_slope_per_k": 0.0,
+    "tandem_bottom_sigma_temperature_c": [
+        0.0
+    ],
+    "tandem_bottom_sigma_value_25c": 0.0,
+    "tandem_bottom_sigma_values_ev": [
+        0.0
+    ],
+    "tandem_description": "",
+    "tandem_format": "",
+    "tandem_module_name": "III-V tandem (GaInP/GaAs)",
+    "tandem_operation": "",
+    "tandem_provenance_confidential": "",
+    "tandem_provenance_exported": "",
+    "tandem_provenance_sources": "",
+    "tandem_rz_ohm_cm2": 0.0,
+    "tandem_spectral_resource_file": "<invalid>",
+    "tandem_top_area_cm2": 0.0,
+    "tandem_top_bandgap_model": "",
+    "tandem_top_bandgap_slope_per_k": 0.0,
+    "tandem_top_bandgap_temperature_c": [
+        0.0
+    ],
+    "tandem_top_bandgap_value_25c": 0.0,
+    "tandem_top_bandgap_values_ev": [
+        0.0
+    ],
+    "tandem_top_beta": 0.0,
+    "tandem_top_eqe_temperature_c": [
+        0.0
+    ],
+    "tandem_top_eqe_values": [
+        [
+            0.0
+        ]
+    ],
+    "tandem_top_eqe_wavelength_nm": [
+        0.0
+    ],
+    "tandem_top_gsh_s_cm2": 0.0,
+    "tandem_top_j0_extra_activation_ev": 0.0,
+    "tandem_top_j0_ratio": [
+        0.0
+    ],
+    "tandem_top_n": [
+        0.0
+    ],
+    "tandem_top_photocurrent_fit_degree": 0.0,
+    "tandem_top_photocurrent_scale": 0.0,
+    "tandem_top_pn": 0.0,
+    "tandem_top_rser_ohm_cm2": 0.0,
+    "tandem_top_sigma_model": "",
+    "tandem_top_sigma_slope_per_k": 0.0,
+    "tandem_top_sigma_temperature_c": [
+        0.0
+    ],
+    "tandem_top_sigma_value_25c": 0.0,
+    "tandem_top_sigma_values_ev": [
+        0.0
+    ],
+    "tandem_version": 0.0,
     "term_int_rate": 7.0,
     "term_tenor": 18.0,
     "tod_library": "Uniform Dispatch",
