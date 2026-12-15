@@ -16,7 +16,7 @@ For the desired reservoir:<br>
 
 //@ name=length;type=number;label=Length(m):;value=900;
 //@ name=width;type=number;label=Width(m):;value=500;
-//@ name=depth;type=number;label=Depth(m):;value=3000;
+//@ name=depth;type=number;label=Depth(m):;value=3000;initvar=resource_depth;
 
 
 // controls user inputs and options, sets file as chosen weather file

@@ -748,6 +748,27 @@ void MacroPanel::CreateUI( const wxString &buf )
 			name( tab["name"] ),
 			label( tab["label"] ), 
 			value( tab["value"] );
+		
+		// adding capability to initialize the value to that of a variable in the current case.  This is useful for macros that want to use the current case as a starting point.
+		if ( tab.find("initvar") != tab.end() )
+		{
+			Case *cc = SamApp::Window()->GetCurrentCase();
+			if ( cc )
+			{
+				wxString initvar = tab["initvar"];
+				if ( !initvar.IsEmpty() )
+				{
+					if (auto vv = cc->Values(0).Get(initvar))
+						value = vv->AsString();
+					else
+					{
+						// if the variable is not found in the current case, check the default values in the configuration
+						auto& vv2 =	cc->GetConfiguration()->Variables[0].DefaultValue(initvar);
+						value = vv2.AsString();
+					}
+				}
+			}
+		}
 
 		if ( name.IsEmpty() )
 			continue;
