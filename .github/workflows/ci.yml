@@ -3,6 +3,13 @@ name: CI
 on:
   push:
   pull_request:
+  workflow_dispatch:
+    inputs:
+      target_branch:
+        description: 'Branch name to match across SAM, lk, wex, and ssc (falls back to patch)'
+        required: false
+        default: ''
+        type: string
 
 env:
   # Customize the CMake build type here (Release, Debug, RelWithDebInfo, etc.)
@@ -89,6 +96,23 @@ jobs:
       if: ${{ github.event_name == 'push' }}
       run:  |
           echo "GIT_BRANCH=${{ github.ref_name }}" >> $GITHUB_ENV
+
+    - name: Resolve branches for workflow_dispatch
+      if: ${{ github.event_name == 'workflow_dispatch' }}
+      shell: bash
+      env:
+        TARGET_BRANCH: ${{ inputs.target_branch }}
+        REPO: ${{ github.repository }}
+      run: |
+        BRANCH="${TARGET_BRANCH:-${GITHUB_REF_NAME}}"
+        echo "GIT_BRANCH=${BRANCH}" >> "$GITHUB_ENV"
+        REPO_URL="https://github.com"
+        if git ls-remote --heads --exit-code "${REPO_URL}/${REPO}.git" "refs/heads/${BRANCH}" >/dev/null 2>&1; then
+          echo "SAM_REF=${BRANCH}" >> "$GITHUB_ENV"
+        else
+          echo "SAM_REF=${DEFAULT_BRANCH}" >> "$GITHUB_ENV"
+        fi
+
     - name: Determine branches for other repos
       shell: bash {0}
       run: |
@@ -99,13 +123,24 @@ jobs:
         if [[ $? != "0" ]]; then echo "WEX_BRANCH=$DEFAULT_BRANCH" >> $GITHUB_ENV; else echo "WEX_BRANCH=$GIT_BRANCH" >> $GITHUB_ENV; fi
         git ls-remote --heads --exit-code https://github.com/${GITHUB_REPOSITORY_OWNER}/ssc.git $GIT_BRANCH
         if [[ $? != "0" ]]; then echo "SSC_BRANCH=$DEFAULT_BRANCH" >> $GITHUB_ENV; else echo "SSC_BRANCH=$GIT_BRANCH" >> $GITHUB_ENV; fi
+
+    - name: Log resolved branches
+      shell: bash
+      run: |
+        echo "event_name=${{ github.event_name }}"
+        echo "GIT_BRANCH=${GIT_BRANCH}"
+        echo "SAM_REF=${SAM_REF:-<default checkout>}"
+        echo "LK_BRANCH=${LK_BRANCH}"
+        echo "WEX_BRANCH=${WEX_BRANCH}"
+        echo "SSC_BRANCH=${SSC_BRANCH}"
+        
     - name: Get git ref of sibling dependencies
       run: |
-        ref=$(git ls-remote --exit-code https://github.com/NREL/lk.git refs/heads/$LK_BRANCH | awk '{print $1}')
+        ref=$(git ls-remote --exit-code https://github.com/NatLabRockies/lk.git refs/heads/$LK_BRANCH | awk '{print $1}')
         echo "ref_of_lk=$ref" | tee --append $GITHUB_ENV
-        ref=$(git ls-remote --exit-code https://github.com/NREL/wex.git refs/heads/$WEX_BRANCH | awk '{print $1}')
+        ref=$(git ls-remote --exit-code https://github.com/NatLabRockies/wex.git refs/heads/$WEX_BRANCH | awk '{print $1}')
         echo "ref_of_wex=$ref" | tee --append $GITHUB_ENV
-        ref=$(git ls-remote --exit-code https://github.com/NREL/ssc.git refs/heads/$SSC_BRANCH | awk '{print $1}')
+        ref=$(git ls-remote --exit-code https://github.com/NatLabRockies/ssc.git refs/heads/$SSC_BRANCH | awk '{print $1}')
         echo "ref_of_ssc=$ref" | tee --append $GITHUB_ENV
 
     - name: Get cached build data of sibling dependency LK
@@ -120,7 +155,7 @@ jobs:
       with:
         ref: ${{ env.ref_of_lk }}
         path: lk
-        repository: NREL/lk
+        repository: NatLabRockies/lk
     - name: Get cached build data of sibling dependency WEX
       uses: actions/cache@v4
       id: cachedwex
@@ -133,7 +168,7 @@ jobs:
       with:
         ref: ${{ env.ref_of_wex }}
         path: wex
-        repository: NREL/wex
+        repository: NatLabRockies/wex
     - name: Get cached build data of sibling dependency SSC
       uses: actions/cache@v4
       id: cachedssc
@@ -146,7 +181,7 @@ jobs:
       with:
         ref: ${{ env.ref_of_ssc }}
         path: ssc
-        repository: NREL/ssc
+        repository: NatLabRockies/ssc
 
     - name: Build LK
       if: steps.cachedlk.outputs.cache-hit != 'true'
@@ -167,10 +202,11 @@ jobs:
         cmake -Bbuild -DCMAKE_BUILD_TYPE=$BUILD_TYPE -DSAM_SKIP_TESTS=1 -DSAM_SKIP_TOOLS=1 -DSAMAPI_EXPORT=0 -DUSE_XPRESS=0 -DUSE_COINOR=1 -DCMAKE_SYSTEM_VERSION=10.0 -DCMAKE_SYSTEM_PREFIX_PATH=${ORTOOLSDIR} -Dabsl_DIR=${ORTOOLSDIR}\lib\cmake\absl" -Dutf8_range_DIR=${ORTOOLSDIR}\lib\cmake\utf8_range"
         cmake --build build -j4 --target ssc
       
-    - name: Checkout SAM       
+    - name: Checkout SAM
       uses: actions/checkout@v4
       with:
         path: sam
+        ref: ${{ env.SAM_REF }}
     - name: Build sam
       run: |
           cd $GITHUB_WORKSPACE/sam
@@ -210,6 +246,7 @@ jobs:
 
 
   build-windows:
+    if: ${{ github.event_name != 'workflow_dispatch' }}
     runs-on: windows-2022
     strategy:
         matrix:
@@ -295,11 +332,11 @@ jobs:
     - name: Get git ref of sibling dependencies
       shell: bash
       run: |
-        ref=$(git ls-remote --exit-code https://github.com/NREL/lk.git refs/heads/$LK_BRANCH | awk '{print $1}')
+        ref=$(git ls-remote --exit-code https://github.com/NatLabRockies/lk.git refs/heads/$LK_BRANCH | awk '{print $1}')
         echo "ref_of_lk=$ref" | tee --append $GITHUB_ENV
-        ref=$(git ls-remote --exit-code https://github.com/NREL/wex.git refs/heads/$WEX_BRANCH | awk '{print $1}')
+        ref=$(git ls-remote --exit-code https://github.com/NatLabRockies/wex.git refs/heads/$WEX_BRANCH | awk '{print $1}')
         echo "ref_of_wex=$ref" | tee --append $GITHUB_ENV
-        ref=$(git ls-remote --exit-code https://github.com/NREL/ssc.git refs/heads/$SSC_BRANCH | awk '{print $1}')
+        ref=$(git ls-remote --exit-code https://github.com/NatLabRockies/ssc.git refs/heads/$SSC_BRANCH | awk '{print $1}')
         echo "ref_of_ssc=$ref" | tee --append $GITHUB_ENV
 
     - name: Get cached build data of sibling dependency LK
@@ -314,7 +351,7 @@ jobs:
       with:
         ref: ${{ env.ref_of_lk }}
         path: lk
-        repository: NREL/lk
+        repository: NatLabRockies/lk
     - name: Get cached build data of sibling dependency WEX
       uses: actions/cache@v4
       id: cachedwex
@@ -327,7 +364,7 @@ jobs:
       with:
         ref: ${{ env.ref_of_wex }}
         path: wex
-        repository: NREL/wex
+        repository: NatLabRockies/wex
     - name: Get cached build data of sibling dependency SSC
       uses: actions/cache@v4
       id: cachedssc
@@ -340,7 +377,7 @@ jobs:
       with:
         ref: ${{ env.ref_of_ssc }}
         path: ssc
-        repository: NREL/ssc
+        repository: NatLabRockies/ssc
 
     - name: Build LK
       if: steps.cachedlk.outputs.cache-hit != 'true'
@@ -454,6 +491,7 @@ jobs:
     #     python $SAMNTDIR/test/compare_lk_test_output.py ${SAMNTDIR}/test_results_win64.csv ${SAMNTDIR}/build/test_results_win64.csv true
     
   build-mac:
+    if: ${{ github.event_name != 'workflow_dispatch' }}
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
@@ -531,11 +569,11 @@ jobs:
         if [[ $? != "0" ]]; then echo "SSC_BRANCH=$DEFAULT_BRANCH" >> $GITHUB_ENV; else echo "SSC_BRANCH=$GIT_BRANCH" >> $GITHUB_ENV; fi
     - name: Get git ref of sibling dependencies
       run: |
-        ref=$(git ls-remote --exit-code https://github.com/NREL/lk.git refs/heads/$LK_BRANCH | awk '{print $1}')
+        ref=$(git ls-remote --exit-code https://github.com/NatLabRockies/lk.git refs/heads/$LK_BRANCH | awk '{print $1}')
         echo "ref_of_lk=$ref" | tee -a $GITHUB_ENV
-        ref=$(git ls-remote --exit-code https://github.com/NREL/wex.git refs/heads/$WEX_BRANCH | awk '{print $1}')
+        ref=$(git ls-remote --exit-code https://github.com/NatLabRockies/wex.git refs/heads/$WEX_BRANCH | awk '{print $1}')
         echo "ref_of_wex=$ref" | tee -a $GITHUB_ENV
-        ref=$(git ls-remote --exit-code https://github.com/NREL/ssc.git refs/heads/$SSC_BRANCH | awk '{print $1}')
+        ref=$(git ls-remote --exit-code https://github.com/NatLabRockies/ssc.git refs/heads/$SSC_BRANCH | awk '{print $1}')
         echo "ref_of_ssc=$ref" | tee -a $GITHUB_ENV
 
     - name: Get cached build data of sibling dependency LK
@@ -550,7 +588,7 @@ jobs:
       with:
         ref: ${{ env.ref_of_lk }}
         path: lk
-        repository: NREL/lk
+        repository: NatLabRockies/lk
     - name: Get cached build data of sibling dependency WEX
       uses: actions/cache@v4
       id: cachedwex
@@ -563,7 +601,7 @@ jobs:
       with:
         ref: ${{ env.ref_of_wex }}
         path: wex
-        repository: NREL/wex
+        repository: NatLabRockies/wex
     - name: Get cached build data of sibling dependency SSC
       uses: actions/cache@v4
       id: cachedssc
@@ -576,7 +614,7 @@ jobs:
       with:
         ref: ${{ env.ref_of_ssc }}
         path: ssc
-        repository: NREL/ssc
+        repository: NatLabRockies/ssc
 
     - name: Build LK
       if: steps.cachedlk.outputs.cache-hit != 'true'
