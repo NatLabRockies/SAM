@@ -3,6 +3,13 @@ name: CI
 on:
   push:
   pull_request:
+  workflow_dispatch:
+    inputs:
+      target_branch:
+        description: 'Branch name to match across SAM, lk, wex, and ssc (falls back to patch)'
+        required: false
+        default: ''
+        type: string
 
 env:
   # Customize the CMake build type here (Release, Debug, RelWithDebInfo, etc.)
