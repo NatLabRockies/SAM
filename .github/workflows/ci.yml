@@ -59,7 +59,9 @@ jobs:
           libgl1-mesa-dev \
           libgtk2.0-dev \
           mesa-common-dev \
-          unzip
+          rsync \
+          unzip \
+          xvfb
 
     - name: Download OR-Tools
       if: steps.cached-ortools-restore.outputs.cache-hit != 'true'
@@ -83,7 +85,7 @@ jobs:
         ./configure --prefix=$HOME/wx-$WX_VERSION --enable-shared=no --enable-debug=no --with-gtk=2 --with-libjpeg=builtin --with-libpng=builtin --with-regex=builtin --with-libtiff=builtin --with-zlib=builtin --with-expat=builtin --without-libjbig --without-liblzma --without-gtkprint --with-libnotify=no --with-libmspack=no --with-gnomevfs=no --with-opengl=yes --with-sdl=no --with-cxx=11 
         make -j4
         make install
-        sudo ln -s $HOME/wx-$WX_VERSION/bin/wx-config /usr/local/bin/wx-config-3
+        sudo ln -sf $HOME/wx-$WX_VERSION/bin/wx-config /usr/local/bin/wx-config-3
         wx-config-3 --cflags
         echo $HOME/wx-$WX_VERSION/bin >> $GITHUB_PATH
     
@@ -215,7 +217,22 @@ jobs:
 
     - name: Generate test file
       shell: bash {0}
-      run: results="1"; nohup xvfb-run ${SAMNTDIR}"/build/deploy/linux_64/SAMOS.bin" no_sam_file ${SAMNTDIR}"/build/deploy/test_script_ow.lk" &>/dev/null & while [[ $results != "0" ]]; do sleep 60; lines=$(wc -l ${SAMNTDIR}/build/test_results_linux64.csv | cut -d' ' -f1); echo $lines; grep -i final_configuration_eof ${SAMNTDIR}/build/test_results_linux64.csv; results=$?; done 
+      run: |
+        xvfb-run -a "${SAMNTDIR}/build/deploy/linux_64/SAMOS.bin" no_sam_file "${SAMNTDIR}/build/deploy/test_script_ow.lk" &
+        PID=$!
+        results="1"
+        while [[ $results != "0" ]]; do
+          sleep 60
+          if ! kill -0 "$PID" 2>/dev/null && [[ ! -f "${SAMNTDIR}/build/test_results_linux64.csv" ]]; then
+            echo "SAMOS.bin exited before creating test_results_linux64.csv"
+            exit 1
+          fi
+          lines=$(wc -l "${SAMNTDIR}/build/test_results_linux64.csv" 2>/dev/null | cut -d' ' -f1)
+          echo "${lines:-0}"
+          grep -i final_configuration_eof "${SAMNTDIR}/build/test_results_linux64.csv" 2>/dev/null
+          results=$?
+        done
+
     - name: Set up Python ${{ matrix.python-version }}
       uses: actions/setup-python@v4
       with:
@@ -544,7 +561,7 @@ jobs:
         ./configure --prefix=$HOME/wx-$WX_VERSION --enable-stl=yes --enable-shared=no --disable-debug_flag --with-cocoa --enable-universal_binary=x86_64,arm64 --enable-unicode --enable-webview --disable-mediactrl --with-cxx=11 --with-macosx-version-min=10.15  --with-libjpeg=builtin --with-libpng=builtin --with-regex=builtin --with-libtiff=builtin --with-zlib=builtin --with-expat=builtin
         make -j3
         make install
-        sudo ln -s $HOME/wx-$WX_VERSION/bin/wx-config /usr/local/bin/wx-config-3
+        sudo ln -sf $HOME/wx-$WX_VERSION/bin/wx-config /usr/local/bin/wx-config-3
         wx-config-3 --cflags
         echo ${HOME}/wx-$WX_VERSION/bin >> $GITHUB_PATH
         
