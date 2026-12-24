@@ -115,11 +115,10 @@ if not new_ssc.exists():
 #
 ########################################################################################
 
-old_release = resp[previous_release]['tarball_url']
-
+old_release = target_release['tarball_url']
 print(
-    f"Comparing Current branch's SSC Defaults with SSC Released in `{resp[previous_release]['name']}` published at "
-    f"{resp[previous_release]['created_at']}")
+    f"Comparing Current branch's SSC Defaults with SSC Released in `{target_release['name']}` published at "
+    f"{target_release['created_at']}")
 
 with requests.get(old_release, stream=True) as File:
     # stream = true is required by the iter_content below
