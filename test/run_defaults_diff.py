@@ -41,24 +41,25 @@ from ctypes import *
           2. Path to the new ssc library
 """
 
+import os
+import requests
+
 headers = {"Accept": "application/vnd.github+json"}
 token = os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
 if token:
     headers["Authorization"] = f"Bearer {token}"
 
 r = requests.get(
-    "https://api.github.com/repos/NatLabRockies/SAM/releases",
+    "https://github.com",
     headers=headers,
     timeout=30,
 )
 r.raise_for_status()
 resp = r.json()
-if not resp:
-    raise RuntimeError("No releases found for NatLabRockies/SAM")
+if not isinstance(resp, list) or not resp:
+    raise RuntimeError(f"Unexpected releases response: {resp}")
 
-# Get the previous SAM release
 previous_release = 0
-
 print(f"Comparing Current Branch's SSC Variables and SAM Defaults to those from Release {resp[previous_release]['tag_name']}")
 
 release_desp = resp[previous_release]['body']
