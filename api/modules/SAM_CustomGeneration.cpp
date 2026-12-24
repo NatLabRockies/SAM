@@ -110,12 +110,6 @@ SAM_EXPORT void SAM_CustomGeneration_AdjustmentFactors_adjust_timeindex_aset(SAM
 	});
 }
 
-SAM_EXPORT void SAM_CustomGeneration_HybridCosts_annual_fuel_usage_lifetime_aset(SAM_table ptr, double* arr, int length, SAM_error *err){
-	translateExceptions(err, [&]{
-		ssc_data_set_array(ptr, "annual_fuel_usage_lifetime", arr, length);
-	});
-}
-
 SAM_EXPORT void SAM_CustomGeneration_HybridCosts_degradation_aset(SAM_table ptr, double* arr, int length, SAM_error *err){
 	translateExceptions(err, [&]{
 		ssc_data_set_array(ptr, "degradation", arr, length);
@@ -343,16 +337,6 @@ SAM_EXPORT double* SAM_CustomGeneration_AdjustmentFactors_adjust_timeindex_aget(
 	return result;
 }
 
-SAM_EXPORT double* SAM_CustomGeneration_HybridCosts_annual_fuel_usage_lifetime_aget(SAM_table ptr, int* length, SAM_error *err){
-	double* result = nullptr;
-	translateExceptions(err, [&]{
-	result = ssc_data_get_array(ptr, "annual_fuel_usage_lifetime", length);
-	if (!result)
-		make_access_error("SAM_CustomGeneration", "annual_fuel_usage_lifetime");
-	});
-	return result;
-}
-
 SAM_EXPORT double* SAM_CustomGeneration_HybridCosts_degradation_aget(SAM_table ptr, int* length, SAM_error *err){
 	double* result = nullptr;
 	translateExceptions(err, [&]{
@@ -500,6 +484,16 @@ SAM_EXPORT double SAM_CustomGeneration_Outputs_annual_fuel_usage_nget(SAM_table 
 	translateExceptions(err, [&]{
 	if (!ssc_data_get_number(ptr, "annual_fuel_usage", &result))
 		make_access_error("SAM_CustomGeneration", "annual_fuel_usage");
+	});
+	return result;
+}
+
+SAM_EXPORT double* SAM_CustomGeneration_Outputs_annual_fuel_usage_lifetime_aget(SAM_table ptr, int* length, SAM_error *err){
+	double* result = nullptr;
+	translateExceptions(err, [&]{
+	result = ssc_data_get_array(ptr, "annual_fuel_usage_lifetime", length);
+	if (!result)
+		make_access_error("SAM_CustomGeneration", "annual_fuel_usage_lifetime");
 	});
 	return result;
 }
