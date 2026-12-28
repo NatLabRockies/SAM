@@ -373,6 +373,24 @@ if (UNIX)
             COMMAND install_name_tool -change ${SSC_NAME} @executable_path/../Frameworks/${SSC_NAME} ${SAM_APP}/Contents/MacOS/${SAM_NAME}
         #    COMMAND install_name_tool -add_rpath @executable_path/../Frameworks/ ${SAM_APP}/Contents/MacOS/${SAM_NAME}  
         )
+        if (EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/Sandia/osx/cec_degradation_arm64.bin")
+            add_custom_command(
+                TARGET ${SAM_EXE}
+                POST_BUILD
+                COMMAND cp "${CMAKE_CURRENT_SOURCE_DIR}/Sandia/osx/cec_degradation_arm64.bin" ${SAM_APP}/Contents/runtime/bin
+            )
+        endif()
+        if (EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/Sandia/osx/cec_degradation_x86_64.bin")
+            add_custom_command(
+                TARGET ${SAM_EXE}
+                POST_BUILD
+                COMMAND cp "${CMAKE_CURRENT_SOURCE_DIR}/Sandia/osx/cec_degradation_x86_64.bin" ${SAM_APP}/Contents/runtime/bin
+            )
+        endif()
+        if (NOT EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/Sandia/osx/cec_degradation_arm64.bin"
+            AND NOT EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/Sandia/osx/cec_degradation_x86_64.bin")
+            message(WARNING "No macOS CEC degradation worker found in SAM/Sandia/osx")
+        endif()
     else()
         add_custom_command(
                 TARGET ${SAM_EXE}
@@ -390,6 +408,15 @@ if (UNIX)
 #                COMMAND cp -r ${CMAKE_CURRENT_SOURCE_DIR}/build_linux/GtkTheme ${SAM_APP}/linux_64
                 COMMAND cp ${SSC_SO} ${SAM_APP}/linux_64
         )
+        if (EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/Sandia/linux/cec_degradation.bin")
+            add_custom_command(
+                    TARGET ${SAM_EXE}
+                    POST_BUILD
+                    COMMAND cp "${CMAKE_CURRENT_SOURCE_DIR}/Sandia/linux/cec_degradation.bin" ${SAM_APP}/runtime/bin
+            )
+        else()
+            message(WARNING "CEC degradation worker not found in SAM/Sandia/linux")
+        endif()
 
     endif()
 else()
@@ -434,6 +461,9 @@ else()
         COMMAND ${CMAKE_COMMAND}
         ARGS -E copy $ENV{SSCDIR}/ssc/sscapi.h ${CMAKE_CURRENT_SOURCE_DIR}/deploy/runtime
     )
+    if (NOT EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/deploy/runtime/bin/cec_degradation.exe")
+        message(WARNING "CEC degradation worker not found in SAM/deploy/runtime/bin")
+    endif()
 
     file(GLOB ORTOOLS_DLLS "$ENV{ORTOOLSDIR}/bin/*.dll")
     foreach( file_i ${ORTOOLS_DLLS})

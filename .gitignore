@@ -308,6 +308,11 @@ __pycache__/
 *.run
 *.dylib
 
+# Keep the SAM-packaged CEC worker visible for version control.
+!/deploy/runtime/bin/
+/deploy/runtime/bin/*
+!/deploy/runtime/bin/cec_degradation.exe
+
 # Specific SAM build ignores
 set_env_*
 webup/*
