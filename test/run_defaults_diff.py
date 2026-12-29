@@ -41,15 +41,31 @@ from ctypes import *
           2. Path to the new ssc library
 """
 
-resp = requests.get("https://api.github.com/repos/NREL/sam/releases").json()
+headers = {"Accept": "application/vnd.github+json"}
+token = os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
+if token:
+    headers["Authorization"] = f"Bearer {token}"
 
-# Get the previous SAM release
-previous_release = 0
+api_host = "api." + "github.com"
+releases_url = f"https://{api_host}/repos/NatLabRockies/SAM/releases"
 
-print(f"Comparing Current Branch's SSC Variables and SAM Defaults to those from Release {resp[previous_release]['tag_name']}")
+r = requests.get(releases_url, headers=headers, timeout=30)
+r.raise_for_status()
+resp = r.json()
+if not isinstance(resp, list) or not resp:
+    raise RuntimeError(f"Unexpected releases response: {resp}")
 
-release_desp = resp[previous_release]['body']
-linux_download_url = release_desp.split("Linux Download: ")[1].split("\r")[0]
+target_release = next(
+    (rel for rel in resp if not rel.get("draft") and "Linux Download: " in (rel.get("body") or "")),
+    None,
+)
+if target_release is None:
+    raise RuntimeError("No SAM release found containing 'Linux Download: '")
+
+print(f"Comparing Current Branch's SSC Variables and SAM Defaults to those from Release {target_release['tag_name']}")
+
+release_desp = target_release["body"]
+linux_download_url = release_desp.split("Linux Download: ")[1].splitlines()[0].strip()
 
 tmpdir = tempfile.TemporaryDirectory()
 print(f'Downloading {linux_download_url} to temporary dir {tmpdir.name}')
@@ -99,11 +115,10 @@ if not new_ssc.exists():
 #
 ########################################################################################
 
-old_release = resp[previous_release]['tarball_url']
-
+old_release = target_release['tarball_url']
 print(
-    f"Comparing Current branch's SSC Defaults with SSC Released in `{resp[previous_release]['name']}` published at "
-    f"{resp[previous_release]['created_at']}")
+    f"Comparing Current branch's SSC Defaults with SSC Released in `{target_release['name']}` published at "
+    f"{target_release['created_at']}")
 
 with requests.get(old_release, stream=True) as File:
     # stream = true is required by the iter_content below

@@ -175,14 +175,6 @@ extern "C"
 	//
 
 	/**
-	 * Set annual_fuel_usage_lifetime: Fuel usage (lifetime) [kWht]
-	 * options: custom_generation,fuelcell,tcslinearfresnel,tcstroughempirical,tcsgenericsolar,fresnelphysical
-	 * constraints: None
-	 * required if: None
-	 */
-	SAM_EXPORT void SAM_CustomGeneration_HybridCosts_annual_fuel_usage_lifetime_aset(SAM_table ptr, double* arr, int length, SAM_error *err);
-
-	/**
 	 * Set degradation: Annual AC degradation [%]
 	 * options: None
 	 * constraints: None
@@ -338,8 +330,6 @@ extern "C"
 	 * HybridCosts Getters
 	 */
 
-	SAM_EXPORT double* SAM_CustomGeneration_HybridCosts_annual_fuel_usage_lifetime_aget(SAM_table ptr, int* length, SAM_error *err);
-
 	SAM_EXPORT double* SAM_CustomGeneration_HybridCosts_degradation_aget(SAM_table ptr, int* length, SAM_error *err);
 
 	SAM_EXPORT double SAM_CustomGeneration_HybridCosts_land_area_nget(SAM_table ptr, SAM_error *err);
@@ -376,6 +366,8 @@ extern "C"
 	SAM_EXPORT double* SAM_CustomGeneration_Outputs_annual_energy_distribution_time_mget(SAM_table ptr, int* nrows, int* ncols, SAM_error *err);
 
 	SAM_EXPORT double SAM_CustomGeneration_Outputs_annual_fuel_usage_nget(SAM_table ptr, SAM_error *err);
+
+	SAM_EXPORT double* SAM_CustomGeneration_Outputs_annual_fuel_usage_lifetime_aget(SAM_table ptr, int* length, SAM_error *err);
 
 	SAM_EXPORT double SAM_CustomGeneration_Outputs_capacity_factor_nget(SAM_table ptr, SAM_error *err);
 
