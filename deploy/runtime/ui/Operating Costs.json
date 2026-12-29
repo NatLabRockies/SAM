@@ -226,68 +226,6 @@
                 }
             }
         },
-        "Label": {
-            "Visible": 1.0,
-            "ObjectProperties": {
-                "Name": {
-                    "Type": 5.0,
-                    "String": "object 7"
-                },
-                "X": {
-                    "Type": 3.0,
-                    "Integer": 30.0
-                },
-                "Y": {
-                    "Type": 3.0,
-                    "Integer": 123.0
-                },
-                "Width": {
-                    "Type": 3.0,
-                    "Integer": 777.0
-                },
-                "Height": {
-                    "Type": 3.0,
-                    "Integer": 24.0
-                },
-                "Tool Tip": {
-                    "Type": 5.0,
-                    "String": ""
-                },
-                "Caption": {
-                    "Type": 5.0,
-                    "String": "Cost by capacity units are kWdc-yr for PV systems and kWac-yr for CSP, wind, and other systems."
-                },
-                "TextColour": {
-                    "Type": 4.0,
-                    "Color": {
-                        "Red": 0.0,
-                        "Green": 0.0,
-                        "Blue": 0.0,
-                        "Alpha": 255.0
-                    }
-                },
-                "Bold": {
-                    "Type": 2.0,
-                    "Boolean": 0.0
-                },
-                "FontSize": {
-                    "Type": 3.0,
-                    "Integer": 0.0
-                },
-                "WordWrap": {
-                    "Type": 2.0,
-                    "Boolean": 1.0
-                },
-                "AlignRight": {
-                    "Type": 2.0,
-                    "Boolean": 0.0
-                },
-                "AlignTop": {
-                    "Type": 2.0,
-                    "Boolean": 1.0
-                }
-            }
-        },
         "SchedNumeric": {
             "Visible": 1.0,
             "ObjectProperties": {
@@ -560,6 +498,68 @@
                 }
             }
         },
+        "Label": {
+            "Visible": 1.0,
+            "ObjectProperties": {
+                "Name": {
+                    "Type": 5.0,
+                    "String": "om_label"
+                },
+                "X": {
+                    "Type": 3.0,
+                    "Integer": 30.0
+                },
+                "Y": {
+                    "Type": 3.0,
+                    "Integer": 123.0
+                },
+                "Width": {
+                    "Type": 3.0,
+                    "Integer": 777.0
+                },
+                "Height": {
+                    "Type": 3.0,
+                    "Integer": 24.0
+                },
+                "Tool Tip": {
+                    "Type": 5.0,
+                    "String": ""
+                },
+                "Caption": {
+                    "Type": 5.0,
+                    "String": "Cost by capacity units are kWdc-yr for PV systems and kWac-yr for CSP, wind, and other systems."
+                },
+                "TextColour": {
+                    "Type": 4.0,
+                    "Color": {
+                        "Red": 0.0,
+                        "Green": 0.0,
+                        "Blue": 0.0,
+                        "Alpha": 255.0
+                    }
+                },
+                "Bold": {
+                    "Type": 2.0,
+                    "Boolean": 0.0
+                },
+                "FontSize": {
+                    "Type": 3.0,
+                    "Integer": 0.0
+                },
+                "WordWrap": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                },
+                "AlignRight": {
+                    "Type": 2.0,
+                    "Boolean": 0.0
+                },
+                "AlignTop": {
+                    "Type": 2.0,
+                    "Boolean": 1.0
+                }
+            }
+        },
         "SchedNumeric": {
             "Visible": 1.0,
             "ObjectProperties": {
@@ -785,7 +785,8 @@
     },
     "Equations": [],
     "Callbacks": [
-        "on_load{'Operating Costs'} = define() {",
+        "on_load{'Operating Costs'} = define() {\r",
+        "\tom_message();",
         "\tenable( 'om_capacity_escal',#${om_capacity}==1);",
         "\tenable( 'om_fixed_escal',#${om_fixed}==1);",
         "\tenable( 'om_production_escal',#${om_production}==1);",
@@ -804,7 +805,20 @@
         "",
         "on_change{'om_production'} = define() {",
         "\tenable( 'om_production_escal',#${om_production}==1);",
-        "};",
+        "};\r",
+        "\r",
+        "function om_message() {\r",
+        "\ttech = technology();\r",
+        "\tis_hybrid = strpos(tech, \"Hybrid\") != -1;\r",
+        "\tmsg = \"Cost by capacity units are kWdc-yr for PV systems and kWac-yr for CSP, wind, and other systems.\";\r",
+        "\tif (is_hybrid) {\r",
+        "\t\tmsg = \"Cost by capacity units are kWac-yr for all systems.\";\r",
+        "\t}\r",
+        "\telse {\r",
+        "\t\tmsg = \"Cost by capacity units are kWdc-yr for PV systems and kWac-yr for CSP, wind, and other systems.\";\r",
+        "\t}\r",
+        "\tproperty('om_label', 'Caption', msg);\r",
+        "}",
         ""
     ]
 }
